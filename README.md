@@ -13,6 +13,7 @@
   <a href="https://registry.comfy.org"><img src="https://img.shields.io/badge/Comfy%20Registry-technokeys--ai-1f6f73?style=flat-square" alt="Comfy Registry" /></a>
   <a href="https://github.com/technokeys-ai/ComfyUI-LiveDev/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-38c0c4?style=flat-square" alt="MIT License" /></a>
   <img src="https://img.shields.io/badge/Python-3.10%2B-1f6f73?style=flat-square" alt="Python 3.10+" />
+  <a href="https://github.com/sponsors/technokeys-ai"><img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?style=flat-square&logo=github-sponsors" alt="Sponsor on GitHub" /></a>
 </p>
 
 A comprehensive development toolkit and workflow power-suite for ComfyUI. Reload custom nodes the moment their code changes, browse every workflow across ComfyUI and `custom_nodes` in a visual **Workflow Gallery**, snap nodes with **Magnetic Alignment Guides**, fold groups non-destructively with **Visual Fold**, control nodes and Subgraphs remotely with **Bypass LiveDev**, customize **12 wire routing styles & 24 visual effects**, resolve dependency conflicts with one-click rollback, and diagnose errors with **Smart Auto-Fix** — all without restarting the server.
@@ -178,6 +179,10 @@ pip install -r ComfyUI-LiveDev/requirements.txt
 
 ### Option 3: Release Archive
 Extract `ComfyUI-LiveDev.zip` into `ComfyUI/custom_nodes/`, install `requirements.txt` if needed, and restart ComfyUI.
+
+## Support
+
+If **ComfyUI-LiveDev** saves you time, consider supporting its ongoing development via **[GitHub Sponsors](https://github.com/sponsors/technokeys-ai)** ❤️
 
 ## Author
 
