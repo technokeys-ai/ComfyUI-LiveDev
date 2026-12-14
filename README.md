@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://github.com/technokeys-ai/ComfyUI-LiveDev/releases"><img src="https://img.shields.io/github/v/release/technokeys-ai/ComfyUI-LiveDev?style=flat-square&color=38c0c4" alt="Release" /></a>
   <a href="https://registry.comfy.org"><img src="https://img.shields.io/badge/Comfy%20Registry-technokeys--ai-1f6f73?style=flat-square" alt="Comfy Registry" /></a>
-  <a href="https://github.com/technokeys-ai/ComfyUI-LiveDev/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-38c0c4?style=flat-square" alt="MIT License" /></a>
+  <a href="https://github.com/technokeys-ai/ComfyUI-LiveDev/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Source--Available-f59e0b?style=flat-square" alt="Source-Available License" /></a>
   <img src="https://img.shields.io/badge/Python-3.10%2B-1f6f73?style=flat-square" alt="Python 3.10+" />
   <a href="https://github.com/sponsors/technokeys-ai"><img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?style=flat-square&logo=github-sponsors" alt="Sponsor on GitHub" /></a>
 </p>
@@ -190,4 +190,7 @@ Developed by **TechnoKeys** — [https://github.com/technokeys-ai](https://githu
 
 ## License
 
-MIT — Copyright (c) 2026 TechnoKeys. See [LICENSE](LICENSE).
+Distributed under the **ComfyUI-LiveDev Source-Available License** — Copyright (c) 2026 Mohammad (TechnoKeys). See [LICENSE](LICENSE) for full terms:
+- Free for personal & non-commercial use.
+- **Personal modifications / derivative works** require notifying **TechnoKeys** and retaining attribution.
+- **Commercial use, resale, or monetization** is strictly prohibited without prior written permission and a commercial / revenue-share agreement with **TechnoKeys**.

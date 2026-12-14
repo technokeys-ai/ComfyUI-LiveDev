@@ -1,21 +1,34 @@
-MIT License
+ComfyUI-LiveDev Source-Available License
+Copyright (c) 2026 Mohammad (TechnoKeys) — https://github.com/technokeys-ai
 
-Copyright (c) 2026 TechnoKeys (https://github.com/technokeys-ai)
+All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. PERSONAL & NON-COMMERCIAL USE
+Permission is hereby granted, free of charge, to any individual to download,
+install, and run ComfyUI-LiveDev for personal, educational, and non-commercial use.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. MODIFICATIONS & DERIVATIVE WORKS
+You may inspect the source code. However, before distributing, publishing, or
+using any modified version, fork, or derivative work (including for personal
+projects), you MUST notify the copyright holder (TechnoKeys) via GitHub
+(https://github.com/technokeys-ai) or direct contact, and retain this license
+and original copyright attribution in all copies.
 
+3. STRICTLY NO COMMERCIAL USE OR RESALE WITHOUT WRITTEN PERMISSION
+You may NOT sell, resell, sublicense, rent, lease, monetize, bundle into any
+commercial or paid product, or use ComfyUI-LiveDev (or any part of its source
+code or assets) for commercial purposes without obtaining explicit prior written
+permission and an agreed commercial / revenue-sharing license from the
+copyright holder (Mohammad / TechnoKeys).
+
+To request a commercial license, revenue-share agreement, or modification
+approval, please contact TechnoKeys via:
+- GitHub: https://github.com/technokeys-ai/ComfyUI-LiveDev
+
+4. DISCLAIMER OF WARRANTY
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
 FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
